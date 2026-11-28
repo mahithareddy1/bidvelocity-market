@@ -1,0 +1,21 @@
+{
+  "name": "bitvelocity-market-place",
+  "version": "1.0.0",
+  "description": "Real-Time Distributed Bidding & Auction Clearance Engine",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "npm --prefix client run dev",
+    "start": "node server/server.js"
+  },
+  "keywords": ["auction", "realtime", "clearance-engine", "distributed-systems", "algorithms"],
+  "author": "BidVelocity Marketplace",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ws": "^8.23.1"
+  }
+}
